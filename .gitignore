@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/
+dist/
+build/
+coverage/
+.env
+.env.local
+*.log
+*.tmp
+*.swp
+*.swo
