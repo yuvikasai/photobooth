@@ -4,7 +4,7 @@ const photostrips = document.getElementById("photostrips");
 const countdownEl = document.getElementById("countdown");
 const message = document.getElementById("message");
 const stripBtn = document.getElementById("strip");
-const shutterSound = new Audio("../assets/click.wav");
+const shutterSound = new Audio("assets/click.wav");
 
 let capturing = false;
 

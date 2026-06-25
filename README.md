@@ -1,17 +1,20 @@
 # Photobooth Tutorial
 
-This project is a simple photobooth-style web app tutorial built with plain HTML, CSS, and JavaScript. It is organized so you can work through the lesson in a starter version and compare your work against a completed reference version.
+This project is a simple photobooth-style web app tutorial built with plain HTML, CSS, and JavaScript. The completed app now lives at the repository root so it can be published directly with GitHub Pages, while the starter version stays in its own folder for tutorial work.
 
-The repository is split into two parallel code paths:
+The repository is split into two code paths:
 
-- `starter/` contains the files you begin with while following the tutorial.
-- `completed/` contains the finished reference version for comparison or troubleshooting.
-- `assets/` contains shared media used by both versions.
+- the root folder contains the live completed version
+- `starter/` contains the files you begin with while following the tutorial
+- `assets/` contains shared media used by both versions
 
 ## Project Structure
 
 ```text
 photobooth-tutorial/
+├── index.html
+├── style.css
+├── script.js
 ├── README.md
 ├── .gitignore
 ├── assets/
@@ -21,10 +24,6 @@ photobooth-tutorial/
 │   ├── index.html
 │   ├── styles.css
 │   └── script.js
-└── completed/
-    ├── index.html
-    ├── styles.css
-    └── script.js
 ```
 
 ## How to Use the Starter Code
@@ -38,16 +37,6 @@ Use the `starter/` folder when you want to build the project step by step.
 
 This folder is intentionally left as a starting point so you can follow along without seeing the finished implementation too early.
 
-## How to Use the Completed Code
-
-Use the `completed/` folder as the finished reference version.
-
-- Compare your work against it if you get stuck.
-- Open the files there to check expected structure and behavior.
-- Use it to verify your own implementation after finishing a tutorial step.
-
-The completed files are meant for reference, not as the starting point for the exercise.
-
 ## Setup Instructions
 
 1. Clone the repository:
@@ -58,14 +47,14 @@ The completed files are meant for reference, not as the starting point for the e
 
 2. Open the project folder in your editor.
 3. Open `starter/index.html` in a browser to begin working through the tutorial.
-4. If you use a local server extension such as Live Server, you can run the page from the editor for a smoother workflow.
-5. Keep the `completed/` folder available for comparison while you build.
+4. Open the root `index.html` in a browser or use GitHub Pages to view the completed version.
+5. If you use a local server extension such as Live Server, you can run the page from the editor for a smoother workflow.
 
 ## Shared Assets
 
-The following shared assets are used by both the starter and completed versions of the project:
+The following shared assets are used by both the root completed version and the starter version of the project:
 
 - `assets/camera.png`
 - `assets/click.wav`
 
-These files are shared between the starter and completed versions so the tutorial can reference the same branding and sound effects in both places.
+These files are shared so the tutorial can reference the same branding and sound effects in both places.
