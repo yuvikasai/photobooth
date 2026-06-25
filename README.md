@@ -22,7 +22,7 @@ photobooth-tutorial/
 │   └── click.wav
 ├── starter/
 │   ├── index.html
-│   ├── styles.css
+│   ├── style.css
 │   └── script.js
 ```
 
@@ -32,7 +32,7 @@ Use the `starter/` folder when you want to build the project step by step.
 
 1. Open the repository in your code editor.
 2. Start by editing the files in `starter/`.
-3. Keep the code in `starter/index.html`, `starter/styles.css`, and `starter/script.js` aligned with the tutorial instructions.
+3. Keep the code in `starter/index.html`, `starter/style.css`, and `starter/script.js` aligned with the tutorial instructions.
 4. Use the shared files in `assets/` whenever the tutorial references the logo or camera sound.
 
 This folder is intentionally left as a starting point so you can follow along without seeing the finished implementation too early.
